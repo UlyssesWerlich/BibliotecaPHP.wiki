@@ -125,7 +125,7 @@ Depois do usuário preencher os campos e só clicar no botão alterar a senha, s
 **Gerenciar usuário**:
 
 **Descrição**:
-No menu gerenciar usuário o administrador cadastra os usuários com o id do usuário, nome, login, CPF, telefone e suaspermissões de acesso ao sistema como registar visita, registrar ocorrência, quantitativo de livros, relatórios e gerenciar usuário.
+No menu gerenciar usuário o administrador cadastra os usuários com o id do usuário, nome, login, CPF, telefone e suas permissões de acesso ao sistema como registar visita, registrar ocorrência, quantitativo de livros, relatórios e gerenciar usuário.
 
 **Composição**:
 No link para adicionar o usuário abre a tela editar usuário, preenchendo os campos o usuário clica na seleção de permissões e depois clica no botão de alterar ou excluir.
