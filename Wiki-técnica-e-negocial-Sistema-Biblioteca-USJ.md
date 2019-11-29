@@ -100,6 +100,7 @@ Depois de preencher o campo de acordo com sua característica é só clicar no b
 
 **Descrição**:
 No menu relatório externo o usuário pode gerar relatório com datas de início da consulta, final da consulta e selecionar o tipo de relatório.
+No sistema grava também a data e a hora dos registros, pegando a data e hora local do momento que é feito o registro.
 Pode ser relatório de visitas, relatório de ocorrências, consultar ocorrência e quantitativo de livros.
 
 **Composição**:
