@@ -16,7 +16,7 @@ Para instalação dos itens anteriores recomendamos instalar o Xampp, que é um 
 
 Após instalado deve ser startado o Apache e o MySql. Para esse start automático na inicialização da máquina, há necessidade de se setar esses dois módulos na opção “Config” (canto direito superior) e ainda setar a opção “Start Control Panel Minimized” e salvar conforme destacado nas imagens abaixo. Posteriormente há necessidade de se parametrizar o Windows para que acione o Xampp na inicialização. Esta configuração é feita criando-se um atalho do painel de controle do Xampp (  ), que por default encontra-se no caminho C:\xampp, e colando o mesmo em:
 
-![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem1.png)
+![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem1.png)![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem2.png)
 
 C: \ Users \ Nome do usuário \ AppData \ Roaming \ Microsoft \ Windows \ Start   Menu \ Programas \ Inicialização
 
@@ -46,6 +46,7 @@ O cadastro de usuário é feito através de um formulário, onde o usuário deve
 
 **Composição**:
 É utilizado o helper “form”, para criar o formulário de cadastro e suas validações, um link único que é cadastrado no banco de dados.
+![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem3.jpg)
 
 ***
  
@@ -56,6 +57,7 @@ O login é utilizado por quem já está cadastrado no sistema, efetuando o login
 
 **Composição**:
 Caso o usuário não tenha cadastro o sistema não permitirá a entrada no sistema, se errar o nome ou a senha ou os dois também não poderá acessar.
+![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem4.jpg)
 
 ***
  
@@ -66,6 +68,7 @@ O registro de visita é preenchido de acordo com a entrada de alunos ou professo
 
 **Composição**:
 De acordo com a entrada o atendente da biblioteca clica no radio (caixa de seleção) do professor ou aluno e depois clica no botão registrar.
+![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem5.jpg)
 
 ***
 
@@ -76,6 +79,7 @@ O registro de ocorrência é preenchido o título numa caixa de texto e a ocorr�
 
 **Composição**:
 Depois de preencher o título e a ocorrência o usuário clica no botão registrar.
+![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem6.jpg)
 
 ***
  
@@ -86,6 +90,7 @@ O sistema tem no registro de quantitativo de livros três caixas de texto para r
 
 **Composição**:
 Depois de preencher o campo de acordo com sua característica é só clicar no botão de registrar.
+![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem7.jpg)
  
 ***
 
@@ -97,6 +102,7 @@ Pode ser relatório de visitas, relatório de ocorrências, consultar ocorrênci
 
 **Composição**:
 Preenchendo o campo de data inicial e data final o usuário seleciona no radio o tipo de relatório que quer gerar e depois clica no botão gerar relatório.
+![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem8.jpg)![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem9.jpg)
  
 ***
 
@@ -109,6 +115,7 @@ Nas configurações para trocar senha o sistema possui três campos, um com a se
 
 **Composição**:
 Depois do usuário preencher os campos e só clicar no botão alterar a senha, se o usuário não digitar a senha certa ou colocar senhas novas diferente da confirmação o sistema alertará o erro.
+![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem10.jpg)
 
 ***
 
@@ -119,5 +126,6 @@ No menu gerenciar usuário o administrador cadastra os usuários com o id do usu
 
 **Composição**:
 No link para adicionar o usuário abre a tela editar usuário, preenchendo os campos o usuário clica na seleção de permissões e depois clica no botão de alterar ou excluir.
+![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem11.jpg)
  
 ***
