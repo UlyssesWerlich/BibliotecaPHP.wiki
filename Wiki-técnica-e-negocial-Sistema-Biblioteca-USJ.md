@@ -14,6 +14,8 @@ Utilizar um banco de dados. Neste projeto é utilizado o MySQL junto com o PHpMy
 
 Para instalação dos itens anteriores recomendamos instalar o Xampp, que é um servidor independente de plataforma, um software livre, que consiste principalmente na base de dados MySQL, o servidor web Apache e os interpretadores para linguagens de script PHP e Perl.
 
+Carregar no MySQL o Dump do banco de dados que está no repositório GitHub BibliotecaPHP/bancoDeDados/biblioteca.sql
+
 Após instalado deve ser startado o Apache e o MySql. Para esse start automático na inicialização da máquina, há necessidade de se setar esses dois módulos na opção “Config” (canto direito superior) e ainda setar a opção “Start Control Panel Minimized” e salvar conforme destacado nas imagens abaixo. Posteriormente há necessidade de se parametrizar o Windows para que acione o Xampp na inicialização. Esta configuração é feita criando-se um atalho do painel de controle do Xampp (  ), que por default encontra-se no caminho C:\xampp, e colando o mesmo em:
 
 ![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem1.png)![Imagem Xampp](https://github.com/UlyssesWerlich/BibliotecaPHP/blob/master/estilo/imagens/imagem2.png)
